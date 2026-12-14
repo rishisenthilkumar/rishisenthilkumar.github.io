@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curriculum vitae</title>
+<meta name="claude:search" content="An online curriculum vitae for a computational astrophysicist, with experience, a key project, education, skills, leadership and languages laid out in labelled sections under a night-sky header, plus a PDF download button. Also known as a resume page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="home" href="index.html">Rishi Senthil Kumar</a>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="cv.html" aria-current="page">CV</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="index.html#links">Links</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="band sub" id="top">
+  <img class="sky" src="sky.svg" alt="">
+  <div class="wrap">
+    <h1>Curriculum vitae</h1>
+    <p>Computational astrophysicist with a research background in radio astronomy, pulsar timing and orbital mechanics. Experienced with large, noisy observational datasets, radio interference mitigation and precision-timing analysis, with large-scale computation on HPC clusters. Looking for a doctoral position in astronomy or computer science, and open to roles in AI and signal processing.</p>
+    <div class="btns"><a class="btn" href="Rishi_Senthil_Kumar_CV.pdf" target="_blank" rel="noopener">Download PDF</a><a class="btn o" href="index.html#links">Get in touch</a></div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap cv">
+    <h2>Experience</h2>
+    <div>
+      <div class="job"><div class="jh"><h3>Freelance engineer, LLM training and evaluation</h3><time>Mar 2026 to Sep 2026</time></div><p class="org">Mindrift and Aligner, remote</p>
+        <ul class="pts"><li>Verified and quality-checked LLM training data against detailed guidelines, flagging errors.</li><li>Wrote reference content for model training and evaluation.</li><li>Gave technical oversight on physics projects, reviewing the scientific correctness of tasks and solutions.</li></ul></div>
+      <div class="job"><div class="jh"><h3>Research analyst</h3><time>Mar 2024 to Jun 2025</time></div><p class="org">Max Planck Institute for Radio Astronomy, Bonn</p>
+        <ul class="pts"><li>Contributed to deep learning methods for real-time transient detection, as part of a team on the NFDI PUNCH project.</li><li>Built simulated radio datasets to test and validate detection methods.</li><li>Ran and optimised analysis pipelines on HPC clusters, and supported several research projects.</li></ul></div>
+    </div>
+
+    <h2>Key project</h2>
+    <div>
+      <div class="job"><div class="jh"><h3>RFI mitigation using neural networks and pulsar timing</h3><a class="more" href="research.html#thesis">Thesis →</a></div>
+        <ul class="pts"><li>Built a neural network that flags radio interference in wide-band pulsar data, as an alternative to threshold-based flagging.</li><li>Compared it with conventional cleaning methods and used both to time the millisecond pulsar PSR J0740+6620.</li><li>Showed that the neural network gives consistent timing results and catches interference that threshold methods miss.</li></ul></div>
+    </div>
+
+    <h2>Education</h2>
+    <div>
+      <div class="job"><div class="jh"><h3>M.Sc. Astrophysics</h3><time>Oct 2021 to Jun 2025</time></div><p class="org">University of Bonn, Germany</p>
+        <ul class="pts"><li>Thesis grade 1.3 (excellent): deep learning for denoising radio time-series, validated through precision timing of a radio pulsar.</li><li>Coursework: Computational Physics, Statistics, Radio Astronomy, General Relativity, Astroparticle Physics.</li></ul></div>
+      <div class="job"><div class="jh"><h3>B.Sc. Physics</h3><time>Jun 2018 to Jun 2021</time></div><p class="org">Loyola College, Chennai, India</p>
+        <ul class="pts"><li>Graduated with High Distinction (9.30/10 CGPA).</li><li>Coursework: Astronomy, High-Energy Physics, Quantum Field Theory.</li></ul></div>
+    </div>
+
+    <h2>Skills</h2>
+    <dl class="sks">
+      <dt>Programming</dt><dd>Python (pandas, SciPy), C++, Java, SQL</dd>
+      <dt>Machine learning</dt><dd>TensorFlow/Keras, PyTorch, CNNs, time-series modelling, noise and anomaly detection, model benchmarking and validation, hyperparameter tuning, GPU inference, synthetic data generation, physics-informed neural networks</dd>
+      <dt>Data and infrastructure</dt><dd>HPC clusters, Linux, Docker, AWS, terabyte-scale data pipelines</dd>
+      <dt>Analysis</dt><dd>Time-series analysis, statistical modelling, exploratory data analysis, Tableau</dd>
+      <dt>Tools</dt><dd>Git, GitHub, JupyterHub, CI/CD, Slack</dd>
+    </dl>
+
+    <h2>Leadership</h2>
+    <div>
+      <div class="job"><div class="jh"><h3>Founder, Saha Student Circle</h3><time>Mar 2020 to present</time></div><p class="org">Online science-education platform</p>
+        <ul class="pts"><li>Built and grew an online learning community to more than 200 members worldwide, and personally gave over 40 public lectures.</li></ul></div>
+    </div>
+
+    <h2>Languages</h2>
+    <p class="lng">English (C2, proficient) · German (B1, intermediate) · Tamil (native)</p>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© 2026 Rishi Senthil Kumar</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+</body>
+</html>

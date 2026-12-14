@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About me</title>
+<meta name="claude:search" content="A personal about page for an astrophysicist, opening with a short life story from Chennai to Bonn, future interests shown as cards, hobbies, and a captioned photo gallery of radio telescopes, the northern lights, a lecture and travel photography.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="home" href="index.html">Rishi Senthil Kumar</a>
+    <ul>
+      <li><a href="about.html" aria-current="page">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="index.html#links">Links</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="band" id="top">
+  <div class="wrap two">
+    <div>
+      <h2>From Chennai to Bonn</h2>
+      <p>I've been fascinated by astrophysics for as long as I can remember. During my B.Sc. in Physics at Loyola College, Chennai, I was the chair of LARC, Loyola's astronomy club.</p>
+      <p>I found my place at the University of Bonn, and moved into radio astronomy, drawn by the Max Planck Institute for Radio Astronomy and the calibre of its research. There I saw how strongly computer science and radio astronomy intersect. During my thesis I was drawn to machine learning and its practical uses in astronomy, and I had the chance to work on a prototype real-time transient detection pipeline.</p>
+    </div>
+    <div class="pair">
+      <figure><img src="img/effelsberg.jpg" alt="Rishi in front of the Effelsberg 100-m radio telescope" loading="lazy" width="804" height="1000"><figcaption>At the Effelsberg 100-m radio telescope</figcaption></figure>
+      <figure><img src="img/stockert.jpg" alt="Rishi in front of the Stockert radio telescope, in black and white" loading="lazy" width="914" height="1000"><figcaption>At the Stockert radio telescope</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>What's next</h2>
+    <p class="lead">I'm firmly focused on astrophysics. Here's what I'm working on now, and the directions I want to grow in.</p>
+    <div class="grid nx">
+      <article class="card"><span class="tag">Now</span><h3>RFI mitigation and pulsar timing</h3><p>Actively building algorithms for RFI mitigation and pulsar timing on open-source data, from lightweight methods to more complex ones.</p></article>
+      <article class="card"><h3>Deep learning</h3><p>Working with a much wider range of deep learning architectures.</p></article>
+      <article class="card"><h3>Electronics and FPGAs</h3><p>Getting hands-on with electronics and FPGA hardware.</p></article>
+      <article class="card"><h3>AI across disciplines</h3><p>Finding new interdisciplinary uses for AI. Further out, I'm curious about practical fields like finance or medicine.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two rev">
+    <div>
+      <h2>Outside research</h2>
+      <p>When I'm not working with telescope data, I'm usually behind a camera. Photography is my favourite way to spend a trip, and chasing the northern lights in Tromsø was a highlight.</p>
+      <p>I also play badminton, swim and play video games, and I'm an avid football and cricket fan.</p>
+      <div class="chips"><span>Photography</span><span>Badminton</span><span>Swimming</span><span>Video games</span><span>Football</span><span>Cricket</span></div>
+    </div>
+    <div class="pair">
+      <figure><img src="img/photography.jpg" alt="Rishi holding a camera on a mountain cliff walk" loading="lazy" width="954" height="1000"><figcaption>Out with my camera in the mountains</figcaption></figure>
+      <figure><img src="img/tromso.jpg" alt="Rishi with arms spread under green northern lights in the snow" loading="lazy" width="916" height="1000"><figcaption>Under the northern lights in Tromsø, Norway</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap two">
+    <div>
+      <h2>Sharing science</h2>
+      <p>Teaching has always been part of how I learn. Since 2020 I've given over 40 public lectures, many through the Saha Student Circle, and I've spoken at the Popular Science Lecture Series Tamilnadu.</p>
+      <div class="btns" style="margin-top:20px"><a class="btn" href="community.html#talks">See my talks</a><a class="btn o2" href="community.html#circle">Saha Student Circle</a></div>
+    </div>
+    <figure class="one"><img src="img/lecture.jpg" alt="Rishi at a laptop, giving an online lecture" loading="lazy" width="925" height="1000"><figcaption>Giving a lecture for the Popular Science Lecture Series, 2022</figcaption></figure>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© 2026 Rishi Senthil Kumar</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+</body>
+</html>

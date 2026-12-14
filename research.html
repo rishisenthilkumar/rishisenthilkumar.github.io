@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research</title>
+<meta name="claude:search" content="A research page for a computational astrophysicist: a master's thesis on neural network radio interference mitigation and timing of the pulsar PSR J0740+6620, with abstract, method, key figures, a pulsar-mass chart, other research projects as cards, and a code section linking to GitHub.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="home" href="index.html">Rishi Senthil Kumar</a>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="research.html" aria-current="page">Research</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="index.html#links">Links</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="band sub" id="top">
+  <img class="sky" src="sky.svg" alt="">
+  <div class="wrap">
+    <h1>Research</h1>
+    <p>Radio astronomy, pulsar timing and machine learning: building models that clean and search noisy telescope data, and checking them against precision physics.</p>
+  </div>
+</header>
+
+<section class="band" id="thesis" style="padding-bottom:0">
+  <div class="wrap">
+    <span class="tag">M.Sc. thesis · University of Bonn · June 2025</span>
+    <h2 class="tt">Neural network based radio frequency interference mitigation for wide-band timing analysis of PSR J0740+6620</h2>
+    <p class="lead">Carried out at the Max Planck Institute for Radio Astronomy, Bonn. Supervised by Prof. Dr. Michael Kramer and Prof. Dr. Andrina Nicola. Graded 1.3 (excellent).</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="figs big">
+      <div><b>2.140 ± 0.030 <span class="msun">M<sub>⊙</sub></span></b><span>final pulsar mass, from wide-band L, S and UBB timing</span></div>
+      <div><b>2014 to 2024</b><span>Effelsberg 100-m observations, about 120,000 archives</span></div>
+      <div><b>F1 = 97%</b><span>interference detection by the 1-D CNN</span></div>
+      <div><b>4× faster</b><span>than MAD and kurtosis flagging, on GPU</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap cols">
+    <div>
+      <h2>Abstract</h2>
+      <p>Pulsar timing makes high-precision tests of fundamental physics possible, from neutron star masses and tests of general relativity to the detection of low-frequency gravitational waves with pulsar timing arrays. Radio frequency interference (RFI) limits that precision, and traditional statistical thresholding struggles in today's crowded, wide-band radio environment.</p>
+      <p>I developed a neural network technique for flagging RFI in averaged pulsar data and compared it with the conventional statistical methods in PSRCHIVE. Using data cleaned both ways, I ran narrow-band and wide-band timing of the millisecond pulsar PSR J0740+6620 and derived its mass as 2.140 ± 0.030 M<sub>⊙</sub>, consistent with published values within 1σ. The work shows how neural networks can make pulsar timing pipelines more robust, ahead of the next generation of radio observatories.</p>
+    </div>
+    <div>
+      <h2>Method</h2>
+      <ul class="pts">
+        <li>A 1-D convolutional neural network with about 10 million parameters, adapted from a 2-D CNN built for radio transient searches.</li>
+        <li>Training labels made with a custom, threshold-free Python tool, with classes balanced by circular-shift augmentation.</li>
+        <li>Benchmarked against PSRCHIVE's paz algorithm and Python statistical flagging. The CNN matches their S/N gains and stays largely independent of user thresholds.</li>
+        <li>On GPU it runs about 4× faster than MAD and kurtosis flagging at large batch sizes.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>Mass of PSR J0740+6620</h2>
+    <p class="lead">The wide-band timing of the Effelsberg data agrees with the published value within 1σ, with a smaller uncertainty.</p>
+    <div class="ep" id="ep"></div>
+    <p class="note">Dots are the fitted mass, lines show ± 1σ. Effelsberg value from the thesis, timing L-band, S-band and UBB data together. Published value from Fonseca et al. (2021).</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Outlook</h2>
+    <p class="lead">The CNN is a first framework with plenty of room to grow: smarter hyperparameter tuning, more diverse training data from other receivers, and perhaps a real-time pipeline that removes RFI straight at the telescope.</p>
+  </div>
+</section>
+
+<script>
+{
+  const ms=[
+    {t:'Effelsberg wide-band',m:2.140,e:0.030,f:1},
+    {t:'Published (Fonseca et al. 2021)',m:2.08,e:0.07,p:1}
+  ];
+  const lo=1.98,hi=2.22,pc=v=>(v-lo)/(hi-lo)*100;
+  const ticks=[2.00,2.05,2.10,2.15,2.20];
+  document.getElementById('ep').innerHTML=ms.map(r=>`
+    <div class="er${r.f?' fin':''}${r.p?' pub':''}"><div class="lb"><b>${r.t}</b><span>${r.m.toFixed(3)} ± ${r.e.toFixed(3)} M<sub>⊙</sub></span></div>
+    <div class="ax"><i style="left:${pc(r.m-r.e)}%;width:${pc(r.m+r.e)-pc(r.m-r.e)}%"></i><s style="left:${pc(r.m)}%"></s></div></div>`).join('')+
+    `<div class="er tk"><div class="lb"></div><div class="ax">${ticks.map(t=>`<em style="left:${pc(t)}%">${t.toFixed(2)}</em>`).join('')}</div></div>`;
+}
+</script>
+
+
+<section class="band alt" id="more">
+  <div class="wrap">
+    <h2>Other research</h2>
+    <div class="grid" style="margin-top:20px">
+      <article class="card">
+        <div><span class="tag">Deep learning</span><span class="tag">Transients</span></div>
+        <h3>Real-time transient detection</h3>
+        <p>A prototype deep learning pipeline that picks out transient radio signals in raw telescope data as it arrives. Collaborative work with the Max Planck Institute for Radio Astronomy, as part of the NFDI PUNCH project.</p>
+      </article>
+      <article class="card">
+        <div><span class="tag">Simulation</span><span class="tag">HPC</span></div>
+        <h3>Synthetic radio data at scale</h3>
+        <p>Large simulated radio datasets with known signals, used to test and validate detection methods. Part of the same collaboration with MPIfR.</p>
+      </article>
+      <article class="card">
+        <div><span class="tag">Pipelines</span><span class="tag">SQL</span></div>
+        <h3>One reproducible timing pipeline</h3>
+        <p>Over 10 years of multi-instrument pulsar data brought into a single pipeline, which also caught interference in unseen higher-frequency data that threshold methods missed.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="code">
+  <div class="wrap">
+    <div>
+      <h2>Code</h2>
+      <p>My code lives on GitHub. I'm preparing repositories from my research, including the RFI mitigation and pulsar timing work, and they'll appear here once they're published.</p>
+      <a class="btn" href="https://github.com/thedankviper" target="_blank" rel="noopener">View my GitHub</a>
+    </div>
+    <div class="repo">
+      <div class="top">
+        <a class="nm" href="https://github.com/thedankviper" target="_blank" rel="noopener">github.com/thedankviper</a>
+        <span class="pub">Coming soon</span>
+      </div>
+      <p>Featured repositories will be listed here.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© 2026 Rishi Senthil Kumar</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+</body>
+</html>

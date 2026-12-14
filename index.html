@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rishi personal site</title>
+<meta name="claude:search" content="The homepage of a computational astrophysicist's personal website: a night-sky header with a radio telescope among stars, pulsars and gravitational-wave ripples, a short introduction with a portrait, cards leading to research, community and CV pages, and contact links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="home" href="index.html">Rishi Senthil Kumar</a>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="#links">Links</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="band" id="top">
+    <img class="sky" src="sky.svg" alt="">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Hey, I'm Rishi.</h1>
+      <p class="kick">I listen to pulsars, the universe's most precise clocks.</p>
+      <p>I'm an astrophysicist by passion, and I lean heavily towards the computational side of astronomy. I love to code, and I work to close the gap between theory and observations with real software and pipelines, not just notebooks.</p>
+      <div class="btns">
+        <a class="btn" href="research.html">See my research</a>
+        <a class="btn o" href="#links">Get in touch</a>
+      </div>
+    </div>
+  </div>
+</header>
+<section class="band" id="about">
+  <div class="wrap hab">
+    <img class="pt" src="img/portrait.jpg" alt="Portrait of Rishi Senthil Kumar" width="959" height="1000">
+    <div>
+      <h2>About me</h2>
+      <p>I'm a computational astrophysicist with a research background in radio astronomy, pulsar timing and orbital mechanics. I work with large, noisy observational datasets: cleaning out radio interference, building machine learning models that hold up against real data, and checking the results through precision timing, often at scale on HPC clusters.</p>
+      <p>I hold an M.Sc. in Astrophysics from the University of Bonn, with my thesis done at the Max Planck Institute for Radio Astronomy. I'm now looking for a doctoral position in astronomy or computer science, and I'm also open to roles in AI and signal processing.</p>
+      <div class="btns" style="margin-top:24px"><a class="btn" href="about.html">More about me</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="explore" style="padding-top:0">
+  <div class="wrap">
+    <div class="grid ex">
+      <a class="card" href="research.html"><span class="tag">Research</span><h3>Thesis and research</h3><p>Neural network RFI mitigation and timing of the pulsar PSR J0740+6620, plus transient detection and code.</p><span class="more">Explore research →</span></a>
+      <a class="card" href="community.html"><span class="tag">Community</span><h3>Saha Student Circle and talks</h3><p>An online science community of 200+ members and over 40 public lectures since 2020.</p><span class="more">See community and talks →</span></a>
+      <a class="card" href="cv.html"><span class="tag">CV</span><h3>Curriculum vitae</h3><p>Experience at the Max Planck Institute for Radio Astronomy, education, skills and languages.</p><span class="more">View my CV →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="now" style="padding-top:0">
+  <div class="wrap">
+    <div class="now">
+      <span class="nl"><i aria-hidden="true"></i>Currently</span>
+      <ul>
+        <li>Building open-source tools for RFI mitigation and pulsar timing.</li>
+        <li>Open to PhD positions, and to roles in AI and signal processing.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="links">
+  <div class="wrap">
+    <h2>Find me elsewhere</h2>
+    <div class="links" id="linkList"></div>
+    <p class="cs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 C13 9 15 11 23 12 C15 13 13 15 12 23 C11 15 9 13 1 12 C9 11 11 9 12 1Z" fill="currentColor"/></svg>Clear skies!</p>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© 2026 Rishi Senthil Kumar</span>
+    <span class="credit">Website designed with help from Claude</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+{
+  const icon={
+    gh:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.3 18.3 4.6 18.3 4.6c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></svg>',
+    li:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>',
+    mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'
+  };
+  const links=[
+    {i:'gh',n:'GitHub',h:'github.com/thedankviper',u:'https://github.com/thedankviper'},
+    {i:'li',n:'LinkedIn',h:'linkedin.com/in/rishikumar2000',u:'https://www.linkedin.com/in/rishikumar2000/'},
+    {i:'mail',n:'Email',h:'rishisenthilkumar2000@gmail.com',u:'mailto:rishisenthilkumar2000@gmail.com'}
+  ];
+  document.getElementById('linkList').innerHTML=links.map(l=>`
+    <a href="${l.u}" target="_blank" rel="noopener">${icon[l.i]}<b>${l.n}</b></a>`).join('');
+}
+</script>
+</body>
+</html>
