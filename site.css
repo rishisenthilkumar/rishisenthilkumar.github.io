@@ -20,6 +20,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset
 nav{position:sticky;top:0;z-index:5;background:#050818;color:var(--onblue);padding-inline:max(5vw,16px)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
 nav .home{font-family:"Familjen Grotesk",sans-serif;font-size:22px;font-weight:700;text-decoration:none}
+nav .brand{display:flex;align-items:center;gap:10px}
+nav .hb{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;background:#ffffff14;color:var(--sun)}
+nav .hb:hover{background:#ffffff26}
+nav .hb svg{width:20px;height:20px}
 nav li a[aria-current]{background:#ffffff1f}
 nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 nav li a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:500;border-radius:8px}
